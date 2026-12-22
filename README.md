@@ -1,5 +1,5 @@
 # The WPA3-2000 Project
-* WPA3-2000 is a project aiming to backport and unofficially implement WPA3 support into Windows 2000, XP, Vista, 7, 8.x and 10 (1507), and Wi-Fi cards that support those versions of **Microsoft Windows**.
+* WPA3-2000 is a project aiming to backport and unofficially implement WPA3 support into Windows 2000, XP, Vista, 7 and 8.x. It also includes Wi-Fi cards that support those versions of **Microsoft Windows**.
 * *This project is a work in progress!*
 
 ![WPA3-2000 banner](https://raw.githubusercontent.com/MouseySierra/WPA3-2000/refs/heads/main/resources/github/banner.png)
@@ -11,6 +11,25 @@ This is a project that revolts around the Wi-Fi security standard WPA3. Since 20
 
 This matters because if you use Windows 10 or Server 2019 and under, you can not connect or interact with networks on WPA3-Personal and WPA3-Enterprise at all. You'll just proceed to get either a network showing up, but is WEP and you proceed to get a "**Could not connect to this network**" error when attempting to authenticate, or the networks will not show up at all in the **Network and Sharing Center**.
 
+## Roadmap
+| Windows Version | Priority number  | Status  | WPA3-Transition Support Planned | WPA3-Enterprise Support Planned | WPA3-Personal Support Planned | Comment  |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Windows 2000  | 3  | Heldback  | ✔️ Yes  | ⚠️ Maybe  | ❌ Not considered  | Might begin with implementing enough for WPA3-Transition networks to work, but WPA3-Enterprise and WPA3-Personal will not be taken in mind until XP gets proper functionality.  |
+| Windows XP  | 4  | Planned  |  ✔️ Yes  |  ⚠️ Maybe  | ⚠️ Maybe  | Following before 2000, will follow a similar procedure, although WPA3-Enterprise and WPA3-Personal would be more considered. Windows 2000 will get somewhat a fork of XP's implementation as per the same NT5 kernel.  |
+| Windows Vista  | 1  | Planned  | ✔️ Yes   | ✔️ Yes  | ✔️ Yes  | Windows Vista will be the first to try and recieve WPA3 support, as per Longhorn it was the Windows version that changed the underground infrastructure of Windows NT.  |
+| Windows 7  | 2  | Planned  | ✔️ Yes  | ✔️ Yes  | ⚠️ Maybe  | After Vista, 7 is the second priority. Might not do WPA3-Personal on 7, but will consider it as the time goes.  |
+| Windows 8  | 6  | Unconsidered  | ⚠️ Maybe  | ❌ Not considered  | ❌ Not considered  | Microsoft began adding some new Wi-Fi features into Windows 8, such as Client Authentication Issuing certificates. Will follow same similar procedure as 2000.  |
+| Windows 8.1  | 5  | Unconsidered  | ⚠️ Maybe  | ❌ Not considered  | ❌ Not considered  | Same reason as 8, but higher priority because more modern (6.3).  |
+
+***Status Key:***
+
+*Planned* = Eligible to recieve WPA3 from this project early on.
+
+*Holdback* = Might be eligible or will recieve WPA3 a few subversions into the project.
+
+**Unconsidered** = The OS kernel and/or functions are confusing/difficult to implement for, so support will be held back. 
+
+# Frequently Asked Questions
 ## What is the main issue, then?
 The main problem actually revolves around needing 2 guessable prerequisites in order to connect:
 
@@ -25,9 +44,8 @@ Considering the fact that drivers and the Wi-Fi card need to support 802.11ax to
 1. Using a modern Wi-Fi card with edited back-ported drivers for >Vista/7 support.
 2. Implementing 802.11ax support into an older Wi-Fi card with Windows 2000+ support/drivers.
 
-# A small little QnA
 ## Is Windows version support planned out?
-Yes, I have made a table for every Windows version I plan to back-port WPA3 support into:
+Yes, I have made a table for every Windows version I plan to back-port WPA3 support to. You can find it at the top of this README.md.
 
 ## How are Wi-Fi cards and their drivers going to be managed with WPA3?
 Honestly, I did not initially think of those when planning this project out. I had initially thought that it was only the Windows version that needed WPA3 support. However, since the Wi-Fi card also needs 802.11ax support, it's going to be a lot more tricky than expected.
@@ -58,3 +76,6 @@ It will take a long time, and I might need additional help. Speaking of..
 Preferably yes, that would be helpful. As this is a convoluted topic to actually get going, more people would definitely be helpful to making the project actually be completed. 
 
 I would like people who are professionals in **Windows DLLs**, Wi-Fi authentication, and people into RADIUS. Also, knowing **Assembly** and **C++** would be good down the road.
+
+# Contributors
+MouseySierra - Head Lead
