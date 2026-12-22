@@ -1,7 +1,7 @@
 # The WPA3-2000 Project
-<img width="970" height="250" alt="wpa3-2000 banner" src="https://github.com/user-attachments/assets/9608585f-ba85-40d1-a05f-c7625f4cb6b8" />
+![WPA3-2000 banner](https://github.com/MouseySierra/WPA3-2000/resources/github/banner.png)
 
-## Summary of WPA3-2000
+## 
 WPA3-2000 is a project aimed at back-porting and unofficially implementing WPA3 support into Windows 2000, XP, Vista, 7, 8.x and 10 (1507), and Wi-Fi cards that support those versions of **Microsoft Windows**.
 This project is a work in progress!*
 
