@@ -1,9 +1,8 @@
 # The WPA3-2000 Project
-![WPA3-2000 banner](https://github.com/MouseySierra/WPA3-2000/resources/github/banner.png)
+* WPA3-2000 is a project aiming to backport and unofficially implement WPA3 support into Windows 2000, XP, Vista, 7, 8.x and 10 (1507), and Wi-Fi cards that support those versions of **Microsoft Windows**.
+* *This project is a work in progress!*
 
-## 
-WPA3-2000 is a project aimed at back-porting and unofficially implementing WPA3 support into Windows 2000, XP, Vista, 7, 8.x and 10 (1507), and Wi-Fi cards that support those versions of **Microsoft Windows**.
-This project is a work in progress!*
+![WPA3-2000 banner](https://raw.githubusercontent.com/MouseySierra/WPA3-2000/refs/heads/main/resources/github/banner.png)
 
 ## Introduction
 This is a project that revolts around the Wi-Fi security standard WPA3. Since 2020, all modern Wi-Fi routers since now come with WPA3 and as such improves many security issues over WPA2. However, regardless of the new features and security enhancements, WPA3 has one issue:
